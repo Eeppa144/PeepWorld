@@ -12,7 +12,7 @@
 
 *How to play download the desired version of PeepWorld then double click it and open it in a file protocol or use an local server*
 
-*Itch.io Link Coming Soon!!!*
+*Itch.io: https://eeppa.itch.io/peepworld*
 
 ---
 
