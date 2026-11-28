@@ -1,73 +1,43 @@
-# 🏙️ PeepWorld
+markdown
+# 🛠️ PeepWorld - Source Code & Build Pipeline
 
-> **An autonomous society simulator inspired by We Become What We Behold. Manage viruses, protests, and a town full of peeps—or play as the Mayor.**
+Welcome to the **Build** branch! This branch contains the raw source code, assets, and the Python build pipeline used to create PeepWorld.
 
-**PeepWorld** is a pure HTML/CSS/JavaScript sandbox game where you oversee a tiny, chaotic town. Watch citizens buy hats, form friend groups, start protests, and catch a deadly virus. Implement quarantines, fund vaccines, and use police patrols to keep the peace. But be careful—if the town falls into anarchy, you might have to make the ultimate choice: **Purge**.
+## 📁 Repository Structure
 
-**Now featuring Mayor Mode:** Step out of the UI and directly into the town. Walk the streets, take photographs... and yes, draw a gun.
+*   `/js` - The 23 pure JavaScript modules handling the engine, AI, rendering, and UI.
+*   `/data` - JSON files for spritesheets, events, and building configurations.
+*   `/assets` - Original 2D PNGs and audio files.
+*   `build_html.py` - The magic script that compresses everything into a single file.
+*   `template.html` - The base HTML file used for compilation.
 
----
+## ⚙️ The Build Pipeline
 
-## 🎮 Play the Game
+PeepWorld is built entirely with vanilla HTML/CSS/JS and compressed into a single, offline-capable file. 
 
-*How to play download the desired version of PeepWorld then double click it and open it in a file protocol or use an local server*
+To build the game yourself:
+1. Ensure you have **Python 3** installed.
+2. Open your terminal in the root of this branch.
+3. Run the build script:
+   ```bash
+   python build_html.py
+The script will read all assets, Base64-encode the images and audio, inline the JS modules, and output a fully playable PeepWorld_Compiled.html file in the root directory.
 
-*Itch.io Link Coming Soon!!!*
+(The script is designed to handle large asset payloads efficiently without causing RAM spikes, a technique refined from previous single-file HTML projects.)
 
----
+🧠 Architecture Notes
+Engine: Custom 2D Canvas renderer with Y-sorting to handle 500+ autonomous entities at 60fps.
 
-## ✨ Features
+State Management: The game uses a robust state machine to switch between Main Menu, Game Mode Selector, Classic Mode, From Scratch Mode, and Mayor Mode.
 
-*   **Autonomous Citizens:** 500+ peeps with their own moods, economies, friend circles, and daily routines. They buy hats, chat, and wander the town square.
-*   **Pandemic Management:** Balance the spread of a mutating virus against public trust. Lockdowns, quarantines, and vaccinations save lives but cost money and cause unrest.
-*   **The Political Spiral:** Protests erupt. Love-shirt activists fight for infected rights. Criminals exploit the chaos. The event log tells the story of a society collapsing in real-time.
-*   **Mayor Mode:** Take direct control. Use WASD to move, take photos to sway public opinion, or draw a weapon to enforce your rule. (Trust us, the town reacts).
-*   **The Purge:** When all else fails, a desperate emergency cull. It will save the town, but it will destroy your legacy.
+AI: Peeps use a utility-based AI system to determine their actions (wander, chat, buy hats, commit crimes, flee).
 
----
+🚀 Looking for the compiled game?
+If you just want to play the game, head over to the game branch to download the ready-to-play HTML files.
 
-## 🛠️ Technical Flex (The "Pure JS" Approach)
+📜 Credits
+Game Design & Direction: Eeppa
 
-PeepWorld is built without heavy game engines like Unity, Godot, or even React. It is a raw, high-performance web sandbox:
+AI Coding Assistance: Z.ai GLM 5.3, ChatGPT 6 Luna
 
-*   **Vanilla Canvas / DOM:** All rendering is handled via HTML5 Canvas and standard CSS overlays.
-*   **The Build Pipeline (`build_html.py`):** The entire game—23 JavaScript modules, 64 sprite images, 16 sound files, and 29 JSON data files—is compressed and inlined into **one single standalone HTML file** (~2.2MB). 
-*   **Performance:** Sustains 60 FPS with over 500 autonomous entities, chatting logic, and particle effects.
-
-### 📂 Repository Structure
-*   `/build` - Contains the Python build script and all raw source code/assets.
-*   `/game` - Contains the compiled, playable single-file HTML versions of the game.
-*   `LICENSE` - MIT License and third-party credits.
-
----
-
-## 📸 Screenshots
-
-*<img width="731" height="531" alt="image" src="https://github.com/user-attachments/assets/3c7a01eb-d707-44a9-b394-7f8db0084ae8" />
-*
-
-*"The Mayor firing into the air while the town square protests."*
-
-*<img width="736" height="426" alt="image" src="https://github.com/user-attachments/assets/1c6dd303-3a11-49de-a0b6-684f73e8a262" />
-*
-
-*"Managing an outbreak. Note the red, transparent infected peeps inside the quarantine zone."*
-
----
-
-## 📜 Credits & License
-
-*   **Created by:** Eeppa
-*   **Game Design:** Eeppa, assisted by ChatGPT 6 Luna.
-*   **Code Implementation:** Assisted by Z.ai GLM 5.3.
-*   **Inspiration & Art:** This project utilizes art and code inspired by **"We Become What We Behold"** created by **Nicky Case**, which is released under the **CC0 1.0 Universal (Public Domain Dedication)** license. [Original Repo](https://github.com/ncase/wbwwb).
-*   **Audio:** Sound effects are licensed under CC0 and CC BY. Full attributions are listed in the `LICENSE` file.
-
-This project is licensed under the **MIT License**. See the [LICENSE](./LICENSE) file for details.
-
----
-
-## 🤝 Contributing
-Pull requests are welcome! Whether it's adding new hats for the peeps, optimizing the canvas rendering, or introducing new ways for the town to fall into anarchy, feel free to fork the repo and submit a PR. 
-
-If you spot a bug (e.g., the Mayor rendering behind the crowd), please open an issue!
+Original Inspiration: Nicky Case's "We Become What We Behold" (CC0)
