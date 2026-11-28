@@ -19,3 +19,22 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+--------------------------------------------------------------------------------
+THIRD-PARTY ASSETS & CREDITS
+--------------------------------------------------------------------------------
+
+1. Original Game Inspiration & Art Assets:
+   This project utilizes art and code inspired by "We Become What We Behold" 
+   created by Nicky Case, which is released under the CC0 1.0 Universal 
+   (Public Domain Dedication) license. 
+   (https://github.com/ncase/wbwwb)
+
+2. Audio Assets:
+   Sound effects used in this game are licensed under CC0 and CC BY. 
+   [CC BY sound effects sourced from the original We Become What We Behold repository. See https://github.com/ncase/wbwwb for full attributions.]
+   
+3. AI Assistance:
+   Game design and planning assisted by ChatGPT 6 luna
+   Code implementation assisted by Z.ai GLM 5.3
+--------------------------------------------------------------------------------
