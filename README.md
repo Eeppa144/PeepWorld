@@ -50,6 +50,7 @@ PeepWorld is built without heavy game engines like Unity, Godot, or even React. 
 
 *<img width="736" height="426" alt="image" src="https://github.com/user-attachments/assets/1c6dd303-3a11-49de-a0b6-684f73e8a262" />
 *
+
 *"Managing an outbreak. Note the red, transparent infected peeps inside the quarantine zone."*
 
 ---
