@@ -10,10 +10,9 @@
 
 ## 🎮 Play the Game
 
-*   **Latest Version:** [Play PeepWorld v3 (Single HTML File)](./game/PeepWorld_V3.html) *(Right-click -> Save As -> double-click to play! No server required.)*
-*   **Want to see where it started?** [Play v1](./game/PeepWorld_V1.html)
+*How to play download the desired version of PeepWorld then double click it and open it in a file protocol or use an local server*
 
-*(If you host this on GitHub Pages, link it here instead!)*
+*Itch.io Link Coming Soon!!!*
 
 ---
 
